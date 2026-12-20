@@ -29,6 +29,13 @@ Technical Systems that are built on a Hardware and Software are likely **Embedde
 
 * [System on Module (SoM)](https://en.wikipedia.org/wiki/System_on_module) - Combines several computer system components on an electronic module or circuit board in simpler words.
 
+* A chiplet is a small, individual semiconductor die designed to perform a specific function. Chip designers divide processor into smaller functional blocks and connect them inside a common package. Chiplet design is in contrast to Monolithic IC Design.
+    - Examples:
+        - CPU chiplet - Performs general processing.
+        - GPU chiplet - Performs graphics processing.
+        - Memory chiplet - Stores data.
+        - I/O chiplet - Handles input and output communication.
+
 ## Architecture:
 
 Computer Architecture refers to those attributes of a system that have a direct impact on the logical execution of a program. Computer organization refers to the operational units and their interconnections that realize the architectural specifications. $^{[2]}$
@@ -213,16 +220,17 @@ Linking may be done by either the compiler (arm-none-eabi-gcc) or linker (arm-no
 
 Bare-Metal is a low-level programming done to interface the Hardware directly. Bare-Metal Programming instructions directly runs on the Hardware Processor & Memory, without any abstraction layer involved. As Instructions are carried out directly on Hardware Registers, Bare-Metal is also known as Register Level Programming. Primary references are device datasheet, Technical Brief Reference and header files.
 
-Startup code is used as a starting point of Bare-metal applications to set up the entry point (set Reset Handler using interupt vector table), initialize globals from the .data and .bss sections (optional before call to main(), but usually practiced), and then jump to the entry function that is conventionally main().
+Startup code is used as a starting point of Bare-metal applications to set up the entry point (set Reset Handler using interrupt vector table), initialize globals from the .data and .bss sections (optional before call to main(), but usually practiced), and then jump to the entry function that is conventionally main().
 
 In a C program development under the modern PC or an Operating System, the OS and compiler toolchain provide this code and it need not be setup by a developer. C Run-time (CRT) library provides the foundational environment required for a C/C++ progam to execute. Key components of the CRT are: Startup Code, Standard Library Functions, Exit and Cleanup, and Exception Handling (only for C++).
 
 Note: With a custom startup source, any global function (global, because the assembler or linker need to find and reference it) can be used and application may then not have a main() function defined.
 
 World Before main() execution:
-- Reset Vector
-- Hardware Init
-- Startup Code
+- Power-On Reset (POR) and Stack Init. Fetches Reset Vector.
+- Reset Vector - Core CPU Registers are Initialized.
+- Hardware Init. RAM memory (.data is initialized, .bss is zeroed in SRAM)
+- Startup Code. System and clock init. Setup vector tables.
 - Call to the entry function which is usually `main()`
 
 ## Operating System based Programming
@@ -259,7 +267,9 @@ Key components:
 
 [Blackberry QNX Neutrino RTOS](https://prod-blackberry-qnx2.adobecqms.net/en/software-solutions/embedded-software/qnx-neutrino-rtos) also offers Bound Multi-processing (BMP), which is said to be an improvement over the standard SMP.
 
-[Yocto](https://www.yoctoproject.org/) is an open-source Linux-like RTOS.
+[Yocto](https://www.yoctoproject.org/) is a build system for custom Linux distributions.
+
+[Zephyr](https://zephyrproject.org/) an open-source Linux-like RTOS.
 
 ### [Embedded Linux](./Embedded-Linux-Development.md)
 
@@ -306,6 +316,7 @@ Several tools exist to assess with the process, such as:
     * Joint Test Action Group (JTAG) is a standardized interface (based on IEEE 1149.1) that allows you to directly communicate with the internals of a chip. It usually involves pins like Test Data In (TDI), Test Data Out (TDO), Test Clock (TCK), Test Mode Select (TMS), Test Reset (TRST, optional). JTAG can access CPU Registers, memory and peripherals directly - even before the system boots.
     * Serial Wire Debug (SWD) is a two-pin interface protocol developed by ARM for debugging and programming ARM-based microcontrollers. The Two pins used are: Serial Wire Data Input/Output (SWDIO) and Serial Wire Clock (SWCLK).
     * Open On-Chip Debugger ([OpenOCD](https://openocd.org/)) is an open-source software tool to access JTAG/SWD functionalities.
+    * DAP-Link, and Segger J-Link (ST-Link for STMicroelectronics boards)
 * Oscilloscope
 * Multimeter
 * Instruction Set Simulator
@@ -347,6 +358,29 @@ Portable Operating System Interface (POSIX) is a set of standards defined by the
 * In C, &lt;unistd.h&gt; header file provides access to POSIX APIs.
 * Scatter-Gather I/O is a technique used for efficiently reading and writing data from and to multiple buffers at once. It allows the I/O operations to handle non-contiguous memory regions as if they were contiguous. 
     * In C, readv() for scatter read and writev() for gather write in system calls in Unix-like operating systems provide implementation for scatter-gather.
+* Concurrent programming with processors refers to structuring computations so that multiple tasks overlap in execution, either on a single CPU through time-slicing or across multiple processors/cores for true parallelism.
+
+[Raspberry Pi](https://raspberrypi.org/) is a single-board computer, designed with powerful processors. Several of their products are:
+- Pi 0
+- Pi 1
+- Pi 2
+- Pi 3
+- Pi 4
+- Pi 400
+- Pi 5
+- Pi 500
+- Compute Module 1 (CM1)
+- Compute Module 3 (CM3) / Compute Module 3+ (CM3+)
+- Compute Module 4 (CM4)
+- Compute Module 5 (CM5) - A stripped down version of the Raspberry Pi 5 to a compact module, requiring a separate IO board or custom carrier board for bringing out physical connections such as HDMI, USB, or Ethernet.
+- Pico, Pico 2
+
+Raspberry Pi OS, formerly known as Raspbian, includes a desktop environment, web browser, development tools, and utilities.
+    - Lite version of Raspberry Pi OS does not include graphical interface. It is suitable for Advanced users.
+    - Raspberry Pi Imager: https://www.raspberrypi.com/software/
+    - Default User: pi; Default password: raspberry
+
+Processors used in different Raspberry Pi Models: https://www.raspberrypi.com/documentation/computers/processors.html
 
 # Did You Know?
 
@@ -366,6 +400,7 @@ Portable Operating System Interface (POSIX) is a set of standards defined by the
 ## Software
 
 * Hardware Abstraction Layer (HAL) or Software Development Kit (SDK) from a semiconductor manufacturer.
+* Integrated Development Environment (IDE) with support for their Board Packages.
 
 ## Some References
 
@@ -373,3 +408,4 @@ Portable Operating System Interface (POSIX) is a set of standards defined by the
 2. Computer Organization and Architecture by William Stallings, Pearson India Education Services Publications, ISBN - 978-93-560-6159-0
 3. [Intro to Bare Metal Programming - Episode 1: How to Get Started - Microchip Developer Help - YouTube](https://www.youtube.com/watch?v=_73WcZMLHzo&list=PLtQdQmNK_0DQ8KGcZ1BOPv-3RDPvtqJ1H)
 4. [ARM Compiler for Embedded Reference Guide - ARM Developer](https://developer.arm.com/documentation/101754/0623)
+5. [RTOS Fundamentals - Beginners Guide, FreeRTOS](https://www.freertos.org/Documentation/01-FreeRTOS-quick-start/01-Beginners-guide/01-RTOS-fundamentals)

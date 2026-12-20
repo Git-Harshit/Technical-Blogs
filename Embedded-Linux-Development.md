@@ -179,10 +179,10 @@ This section gives a concise, practical path for beginners to start developing s
 - Clone kernel:
     - git clone https://github.com/torvalds/linux.git
 - Cross-compile kernel:
-    - make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- <defconfig>
-    - make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- zImage dtbs modules -j$(nproc)
+    - `make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- <defconfig>`
+    - `make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- zImage dtbs modules -j$(nproc)`
 - Build a module for target (on host):
-    - make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- M=$(pwd) modules
+    - `make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf- M=$(pwd) modules`
 - Create a minimal rootfs with busybox:
     - Configure and install busybox to a staging directory, create /dev, /proc, /sys, and tar the filesystem.
 
@@ -222,4 +222,7 @@ This section gives a concise, practical path for beginners to start developing s
 - Read kernel documentation for driver models and device tree bindings.
 - Use vendor reference BSPs as a starting point for board-specific details.
 
-This should give you a clear, practical roadmap to begin building, deploying, and debugging embedded Linux systems.
+## Misc.
+
+The Filesystem in Userspace (FUSE) library allows userspace programs to export a virtual filesystem to the Linux kernel. It consists of two main components: the fuse kernel module and the libfuse userspace library. This framework enables the creation of custom filesystems without requiring kernel-level programming.
+    - This also helps with running .AppImage if a Linux distro. doesn't support executing it as an application.

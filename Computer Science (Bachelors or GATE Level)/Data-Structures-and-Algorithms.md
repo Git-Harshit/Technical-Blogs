@@ -13,6 +13,10 @@ Various categories of algorithms exist:
 5. Tree Traversal
 6. Graph Traversal
 
+* Linear Programming: Involves programming for solving linear equations. Linear equations are equations of degree 1. They are of the form with constants multiplied to variables: $`c_1 * x_1 +/- c_2 * x_2 +/- ...`$, and not variable powered (like squared, cubed) or a variable multiplied with another variable. Linear equation problems have equations, constraints, then solving for a maxima or minima. One way of solving them is via simplex algorithm - it uses the fact that the optimal solution will be a vertex of the feasible solution (if exists and is concave, not convex in which any line connecting two points within the shape may go out of the shape) region as plotted in a graph.
+
+* Dynamic Programming (DP)
+
 ## Data Structures
 
 Data structures is an implementation to store data effectively.
@@ -46,6 +50,11 @@ Also known as Planar (for 2-D) or Multi-Dimensional Data Structures.
 3. Graph
 
 Programmatically in C++ (v11 and later), when returning objects from within a function (local scope to enclosing scope), move semantics & return value optimization (RVO) helps with saving the overhead to copy the local items out of the function return value to the assigned container by optimizing the space to be retained for usage in the enclosing scope.
+
+### Types of Data Structures
+
+* Sparse: Data structure that is mostly empty, and only has a few entries of data usually spread across (otherwise, may be 'skewed' to one side instead).
+* Succinct: Data structure that stores information using nearly the minimum possible amount of memory while still supporting efficient operations such as searching, accessing, and updating wherever supported.
 
 ## References
 

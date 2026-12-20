@@ -24,48 +24,126 @@ Knowledge of several algorithms and patterns helps in realizing the efficient so
 
 ## Common Problem Topics
 
+* Ad-hoc / Implementation tricks
 * Backtracking
+* Binary Lifting
 * Bit Manipulation (Bitwise Operators)
+    * Bitsets and bitset DP optimizations
+* Convolutions & Polynomials
+    * FFT, NTT
+    * Polynomial operations, formal power series
 * Constructive Algorithms
+* Complexity & Optimization
+    * Amortized, average vs worst-case analyses
+    * Bit-level optimizations, memory/layout tricks
 * Difference Array, Prefix Sums
-* Disjoint Sets
+* Disjoint Sets (Union-Find)
+    * DSU with rollback
 * Divide and Conquer
+    * Divide and conquer on queries
 * Dynamic Programming (DP)
     * 0/1 Knapsack
     * Bitmask Dynamic Programming
+    * DP on trees (rerooting)
+    * DP optimization techniques (Knuth, Convex Hull Trick, Divide & Conquer DP)
     * Exponential States
     * Matrix Exponentiation
     * Tree Dynamic Programming
-* Game of Nim
+* Fenwick Tree (Binary Indexed Tree)
+* Game Theory
+    * Game of Nim
+    * Sprague–Grundy theorem
 * Geometry
+    * Circle/Polygon algorithms
+    * Computational geometry robustness issues
+    * Convex Hull, Rotating Calipers
+    * Line intersection, orientation/CCW
     * Sweep Line
+* Graph Algorithms (additional)
+    * Bipartite Matching (Hopcroft–Karp)
+    * Bridges & Articulation Points
+    * Centroid Decomposition
+    * Eulerian path/circuit
+    * General Matching (Blossom)
+    * Heavy-Light Decomposition
+    * Lowest Common Ancestor (binary lifting, Euler+RMQ)
+    * Max Flow / Min Cut (Edmonds–Karp, Dinic, Push–Relabel)
+    * Minimum Spanning Tree (Kruskal, Prim)
+    * Strongly Connected Components (Kosaraju, Tarjan)
+    * Topological Sort
+    * Virtual tree techniques
 * Greedy
 * Hashing
+    * Polynomial hashing, Double hashing
+    * Rolling hash (strings)
 * Intervals
+    * Difference-of-events
+    * Interval scheduling
     * Merge Intervals
-* K-way merge
-* Mathematics
-    * Combinatorics
-    * Prime Numbers
+* K-way merge / External merging
+* Linear Algebra
+    * Gaussian elimination
+    * Matrix rank, determinant, linear systems
 * Matrix Traversal
-* Monotonic Stack
-* Path finding
+* Mathematics / Number Theory
+    * Chinese Remainder Theorem (CRT)
+    * Combinatorics
+    * Discrete logarithm (BSGS)
+    * Fast exponentiation
+    * Modular arithmetic, inverses
+    * Multiplicative functions, Euler's phi
+    * Pollard Rho factorization
+    * Miller–Rabin primality
+    * Prime Numbers
+* Miscellaneous
+    * Code-golf considerations (size optimizations)
+    * IO optimizations (fast IO)
+    * Library/Template usage and pitfalls
+* Monotonic Stack / Queue
+* Path finding / Graph Traversal
+    * A* search
+    * Dijkstra, Bellman–Ford
     * Shortest Path in a weighted graph (unequal edge weights, whole number and integer weights)
 * Pre-computation
-    * Prefix/Suffix Arrays
     * Persistent Data Structures
-* Range Minimim Query
+    * Precomputed factorials, inverse factorials
+    * Prefix/Suffix Arrays
+* Pointers
+    * Fast and Slow Pointers
+    * Two Pointers
+* Range Minimum/Maximum Query (RMQ)
+    * Sparse Table
+* Randomization / Probabilistic Methods
+    * Monte Carlo / Las Vegas algorithms
+    * Randomized hashing
 * Segment Tree
+    * Lazy Propagation
+    * Segment Tree Beats
 * Searching
-    * n-ary Search (Binary Search, Ternary Search)
     * Breadth-first Search (BFS)
     * Depth-first Search (DFS)
+    * Iterative deepening
+    * n-ary Search (Binary Search, Ternary Search)
 * Sieve
-* Sliding Window
-* Sorting
-* Pointers
-    * Two Pointers
-    * Fast and Slow Pointers
+    * Linear sieve
+* Sliding Window / Two Pointers
+* Sorting (stable/unstable, custom comparators)
+* String Algorithms
+    * Aho–Corasick
+    * KMP, Z-function, prefix-function
+    * LCP / suffix-based techniques
+    * Manacher's algorithm, Palindromic Tree (Eertree)
+    * Suffix Array, Suffix Automaton, Suffix Tree
+* Testing & Debugging Techniques
+    * Interactive problem strategies (protocols, flush, custom judge)
+    * Stress testing (random test generation)
+* Tree
+    * Balanced Binary Search Trees (BSTs): Treap, AVL, Red–Black
+    * K-D tree / nearest neighbor
+    * Order-statistics tree, Policy Based Data Structures (PBDS)
+    * Range trees
+    * Skip Lists, Splay Trees
+    * Wavelet Trees
 * Trie
 
 Note that the list is not comprehensive.
