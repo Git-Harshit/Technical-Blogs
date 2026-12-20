@@ -6,10 +6,14 @@ Content within here is specific to software or hardware or embedded domains, wit
 ## List of Contents
 
 1. [ARM](./ARM%20Architecture/ARM.md)
+    1. [ARM Cortex-A](./ARM%20Architecture/ARM%20Cortex-A.md)
+    2. [ARM Cortex-R](./ARM%20Architecture/ARM%20Cortex-R.md)
+    3. [ARM Cortex-M](./ARM%20Architecture/ARM%20Cortex-M.md)
 2. [Competitive Programming](./Competitive-Programming-Experience.md)
 3. [Getting started with Embedded Systems](./Embedded-Systems.md)
-4. [RISC-V](./RISC-V.md)
-5. [Taxation in India](./Taxation-in-India.md)
+4. [Embedded Linux](./Embedded-Linux-Development.md)
+5. [RISC-V](./RISC-V.md)
+6. [Taxation in India](./Taxation-in-India.md)
 
 # Disclaimer
 

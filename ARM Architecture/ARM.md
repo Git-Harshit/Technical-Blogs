@@ -7,10 +7,10 @@ ARM licenses its architecture and core specifications, has not been manufacturin
 
 ARM has three profiles of CPU processors:
 
-- Cortex-A: Application Profile, Higher-end, designed to run a complex Embedded Operating System
+- [ARM Cortex-A](./ARM%20Architecture/ARM%20Cortex-A.md): Application Profile, Higher-end, designed to run a complex Embedded Operating System
     - Cortex-X and Neoverse later got added in the same category. 
-- Cortex-R: Real-time processor
-- Cortex-M: Microcontroller profile. Low-end processor, small, highly power-efficient.
+- [ARM Cortex-R](./ARM%20Architecture/ARM%20Cortex-R.md): Real-time processor
+- [ARM Cortex-M](./ARM%20Architecture/ARM%20Cortex-M.md): Microcontroller profile. Low-end processor, small, highly power-efficient.
 
 Other profiles of Processors by ARM are:
 
@@ -37,6 +37,14 @@ ARM Architecture Reference Manual describes an architecture specification releva
 Micro-architecture specifies the Build and Design of a processor. Each ARM Cortex processor counts as a micro-architecture. A feature which is implementation defined is defined under the specific micro-architecture. Each ARM Cortex processor has a Technical Reference Manual (TRM) documentation with features described specific to a processor, and a Configuration and Integration Manual (CIM) on integrating the processor into a system which is relevant to SoC designers. TRMs are available to download from ARM Developer site without a license whereas CIMs are only available to IP licensees.
 
 "Processing Element (PE)" is a generic term for a machine that implements the ARM Architecture.
+
+Programmers Model:
+* Debugging Model
+* Architecture
+    - Instruction Set Architecture (ISA) and Register Set
+- Memory Model
+    * Registers
+- Exception Model
 
 ## Instruction Set
 
@@ -158,12 +166,10 @@ Different ARM profiles have support for different exception types.
 
     - Use of Hypervisor
 
-## Miscellaneous content
+## Software by ARM
 
-* ARM processors have banked registers, meaning some registers are duplicated across different execution modes to allow for rapid context switching during exceptions and privileged operations.
-* Cortex-A, Cortex-R, Cortex-M came from 2005, older ARM cores (before 2005) were named ARM1-ARM11.
 * Software Libraries offered by Arm:
-    * ARM CMSIS
+    * [ARM Common Microcontroller Software Interface Standard (CMSIS)](https://www.arm.com/technologies/cmsis)
     * ARM Compute Library (ACL)
     * ARM NN
     * ARM Performance Libraries
@@ -184,9 +190,14 @@ Different ARM profiles have support for different exception types.
     * Arm Performance Studio
     * Arm Socrates
     * Arm ULINK Probes
-    * Arm Virtual Hardware
+    * [Arm Virtual Hardware](https://www.arm.com/products/development-tools/simulation/virtual-hardware)
     * Arm GNU Toolchain
     * LLVM Embedded Toolchain for ARM
+
+## Miscellaneous content
+
+* ARM processors have banked registers, meaning some registers are duplicated across different execution modes to allow for rapid context switching during exceptions and privileged operations.
+* Cortex-A, Cortex-R, Cortex-M came from 2005, older ARM cores (before 2005) were named ARM1-ARM11.
 
 # References
 
