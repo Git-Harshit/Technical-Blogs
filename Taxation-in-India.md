@@ -257,6 +257,7 @@ Dividend Income referred in Sl. No. 1a (iii)" is for Foreign Dividends.
     * Requires Individual Taxpayer Identification Number (ITIN).
     * Foreign Tax Credit (FTC) won't apply in India if refunded. Full income tax must be paid in India.
     * FYI: U.S. Financial Year is 1st Jan. - 31st Dec. of an year.
+* In Indian stocks, upper and lower circuits are usually set as a percentage from the previous closing price. The circuit limit depends on the security and exchange rules. Minimum is 2%, Maximum is 20%.
 
 ### Foreign Stocks - U.S.
 
@@ -289,6 +290,23 @@ Dividend Income referred in Sl. No. 1a (iii)" is for Foreign Dividends.
         * Financial / Tax Summary report: Lists any dividends received or capital gains from shares sold.
 * Since ITR is filed in INR, conversion from USD to INR must use the USD/INR SBI Telegraphic Transfer Buying Rates (TTBR) conversion rates.
 
+### Foreign Stocks - General
+
+* Non-overlapping regular trading hours can allow off-time trading in IST.
+* Keep a record of the following details per investment:
+    - Purchase date and purchase value.
+    - Sale date and sale value.
+    - Brokerage and transaction charges.
+    - Currency conversion details.
+    - Foreign tax deducted, if any.
+* Liberalised Remittance Scheme (LRS)
+    - RBI facility to allow indian residents to legally send some money from India to the other countries for permitted purposes.
+    - Adds a Tax Collected at Source (TCS) on sending money abroad as remittance, per Financial Year (April YY-March YY+1).
+        * First 10 Lakh INR, as of FY2026-27: Rs. 0
+        * Medical treatment and Education (non-exempt cases like qualifying loan): 2% on above 10L slab
+        * Overseas investment and other covered purposes: 20% on above 10L slab
+        * Note: This TCS is not additional tax, and it can be claimed as a tax credit against the income-tax liability.
+
 ### Form 67
 
 Self-declared form in ITR Portal for claiming Foreign Tax Credit (FTC).
@@ -306,10 +324,16 @@ An ITR filed (validated, verified, e-verified) will have the corresponding ackno
 
 To revise it, start filing a new ITR by selecting status (Individual, HUF, others), selecting ITR form, then in Return Summary -> Part A - General Person Information, in Filing Status, choose filed u/s 139(5) Revised- Return revised after filing original return. Next, provide the original receipt number of original return and the date of filing of original return.
 
+## Handling a Demand Notice
+
+Navigate to Pending Actions → Response to Outstanding Demand. Choose "Disagree with demand (Either in Full or Part)", then  select a reason and provide details.
+- For partial disagreement, the undisputed portion has to be paid.
+
 ## References
 
 - Assisted Filing: https://www.incometax.gov.in/iec/foportal/help/assissted-filing
 - Sections of the IT Act: https://www.incometaxindia.gov.in/income-tax-act
+- Validation Rules: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-05/CBDT__e-Filing_ITR%202_Validation%20Rules_AY%202026-27_V1.0.pdf
 
 ## Disclaimer
 
